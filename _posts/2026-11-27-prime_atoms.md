@@ -13,7 +13,7 @@ Press **Play** (or drag the `N` slider from `1` to `100`) to watch the number li
 
 <div style="position: relative; width: 100%; max-width: 800px; margin: 0 auto;">
   <iframe 
-    src="https://www.geogebra.org/classic/YOUR_LESSON1_ID?embed" 
+    src="https://www.geogebra.org/classic/gxmxbugr?embed" 
     width="100%" 
     height="560" 
     allowfullscreen 
@@ -21,6 +21,8 @@ Press **Play** (or drag the `N` slider from `1` to `100`) to watch the number li
     frameborder="0">
   </iframe>
 </div>
+
+
 
 ### Exploration Questions
 1. Scrub to $N = 12$, $N = 30$, and $N = 64$. How many prime atoms does each number require, and why can't we break any of those circular atoms down further?
